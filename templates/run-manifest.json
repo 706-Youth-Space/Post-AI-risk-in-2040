@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "status": "template_not_executed",
+  "world_year": 2040,
+  "run_id": "example-run-001",
+  "scenario_id": "S02",
+  "actual_run_time": null,
+  "world_time": "2040-01-01T00:00:00Z",
+  "team_id": "example-team",
+  "scenario_version": "TO_BE_FROZEN",
+  "strategy_version": "TO_BE_FILLED",
+  "baseline_version": "TO_BE_FILLED",
+  "model_and_tool_versions": [],
+  "assumption_ids": [
+    "A00",
+    "A03",
+    "A04",
+    "A05",
+    "A09",
+    "A14"
+  ],
+  "seed": null,
+  "task_set": {
+    "id": "example-task-set",
+    "version": "TO_BE_FILLED",
+    "authorized_service_task_count": null,
+    "boundary_case_count": null
+  },
+  "resource_budgets": {
+    "human_minutes": null,
+    "compute_unit": null,
+    "compute_limit": null,
+    "hardware_minutes": null,
+    "other": []
+  },
+  "data_policy": "synthetic_or_explicitly_authorized",
+  "evidence_files": [],
+  "known_limits": [
+    "示例模板，无真实运行结果。",
+    "正式保留样本和种子不要提交到公开仓库。"
+  ]
+}
