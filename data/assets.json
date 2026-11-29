@@ -1,0 +1,1765 @@
+{
+  "schema_version": "1.0",
+  "title": "后AI既有研究与2040挑战资产谱系",
+  "verified_on": "2026-11-29",
+  "world_year": 2040,
+  "scope": "本库是设计与协作库。引用既有公开研究入口，不表示已迁移源码、审计全部模型、获得新的重用许可或交付可运行沙盘。",
+  "status_legend": {
+    "verified_catalogue": "已读取公开目录并核对标题、路径和说明；不代表线上运行复测通过。",
+    "historical_lead": "既有研究框架线索；未确认独立可用的公开交付。",
+    "new_for_2040": "本次为2040统一世界新增的设计文件或组织结构。"
+  },
+  "verification": {
+    "method": "读取公开仓库项目目录、README、AGENTS、迁移说明、source-archive元数据、Release元数据及main目录树。",
+    "source_repository_commit": "bb60f1662463fc892f39a3f5ff67c6b9738fcd58",
+    "catalogue_project_count": 41,
+    "selected_catalogue_asset_count": 33,
+    "live_page_check": "尝试读取4个核心Pages入口，检索工具返回不可访问；不据此断定项目已下线，其线上运行保持未复测。",
+    "archive_binary": "未下载、未解压；归档大小与SHA-256仅核对元数据的一致性。",
+    "private_material_policy": "不公开私人对话链接、账户信息、内部来源标识或原始聊天记录。"
+  },
+  "source_collection": {
+    "repository_url": "https://github.com/PostAI-Inst/labs",
+    "site_url": "https://postai-inst.github.io/labs/",
+    "catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+    "readme_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/README.md",
+    "migration_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/MIGRATION.md",
+    "archive_manifest_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/source-archive.json",
+    "release_url": "https://github.com/PostAI-Inst/labs/releases/tag/v0.1.0-labs",
+    "archive": {
+      "name": "postai-labs-source-20261124.zip",
+      "download_url": "https://github.com/PostAI-Inst/labs/releases/download/v0.1.0-labs/postai-labs-source-20261124.zip",
+      "bytes": 282140610,
+      "sha256": "2f50ad2791eff62fd0b02235e26f752126114ce909c9566eeb732f9385366b5d",
+      "verification": "metadata_only_not_downloaded"
+    },
+    "layout": "Release保存完整初始源包，main保存目录和增量覆盖；不能以main中没有project文件判断原项目不存在。",
+    "licence": "原仓库未附加统一开源许可证；保留原署名和每项许可，公开展示不自动增加重用或商用许可。"
+  },
+  "assets": [
+    {
+      "id": "orbital-observatory",
+      "title": "全球轨道与地面光度实验室",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "轨道算力",
+      "priority": "P0",
+      "scenario_ids": [
+        "S01",
+        "S07",
+        "S10"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/orbital-observatory/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/orbital-observatory/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/orbital-observatory/index.html",
+      "source_updated_at": "2026-11-17",
+      "catalogue_status": "ready",
+      "catalogue_description": "WebGL 轨道、地面夜空、建设年代、工业扩产与太阳系尺度。",
+      "catalogue_notes": "WebGL2 与浮点颜色缓冲需求；条件情景，非部署概率预测。",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用轨道、地面体验、建设年代和工业扩产的视觉关系，作为世界导览与公众解释。"
+      ],
+      "adaptation_gaps": [
+        "需增加服务依赖、控制权限、失效与恢复状态；视觉点数量不能代替真实卫星逐体动力学或碎片传播求解。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "compute-future",
+      "title": "算力未来：从人均需求到轨道工程",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "轨道算力",
+      "priority": "P0",
+      "scenario_ids": [
+        "S01",
+        "S09",
+        "S10"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/compute-future/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/compute-future/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/compute-future/index.html",
+      "source_updated_at": "2026-11-16",
+      "catalogue_status": "ready",
+      "catalogue_description": "调整服务需求、芯片能效、成本与轨道工程参数，检查算力扩张的物理账本。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用需求—能效—成本—轨道工程的物理账本结构。"
+      ],
+      "adaptation_gaps": [
+        "统一 IT 功率、设施功率、可用服务量与时段；复核单位和来源后才可进入比赛参数。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "rocket",
+      "title": "从火箭到空间算力",
+      "status": "verified_catalogue",
+      "type": "三维沙盘",
+      "theme": "轨道算力",
+      "priority": "P1",
+      "scenario_ids": [
+        "S01",
+        "S06",
+        "S10"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/rocket/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/rocket/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/rocket/index.html",
+      "source_updated_at": "2026-11-17",
+      "catalogue_status": "ready",
+      "catalogue_description": "旋转与拆解火箭和卫星，探索运力、推进剂、复用成本、热控与空间算力星座的扩张条件。",
+      "catalogue_notes": "来源快照截至2026-11-17。 轨道运力与星座规模是条件模型；内部系统和未来放大构型为示意。",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用运力、推进剂、复用成本、热控和星座扩产的约束分解。"
+      ],
+      "adaptation_gaps": [
+        "原数据快照和放大构型不能直接作为2040事实；需增加建设时滞、维修、备件和运输中断。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "orbital-dawn-film",
+      "title": "晨昏线上的星群",
+      "status": "verified_catalogue",
+      "type": "交互影片",
+      "theme": "轨道算力",
+      "priority": "P1",
+      "scenario_ids": [
+        "S01",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/orbital-dawn-film/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/orbital-dawn-film/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/orbital-dawn-film/index.html",
+      "source_updated_at": "2026-11-19",
+      "catalogue_status": "ready",
+      "catalogue_description": "将轨道建设、反射光度和不同城市的地面体验连成可暂停探索的交互影片。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用从工业建设到夜空体验的叙事节奏和可暂停探索方式。"
+      ],
+      "adaptation_gaps": [
+        "需要明确情景假设、模型不确定性与公众选择；该作品不是碰撞或攻击模拟器。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "orbital-datacenter-film",
+      "title": "天上的机房：造一圈星",
+      "status": "verified_catalogue",
+      "type": "交互影片",
+      "theme": "轨道算力",
+      "priority": "P1",
+      "scenario_ids": [
+        "S01",
+        "S09"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/orbital-datacenter-film/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/orbital-datacenter-film/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/orbital-datacenter-film/index.html",
+      "source_updated_at": "2026-11-18",
+      "catalogue_status": "ready",
+      "catalogue_description": "从单颗卫星到星座组网的交互影像，配有观测台、模型与来源。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用单星—星座—地面服务的解释层级与观测台入口。"
+      ],
+      "adaptation_gaps": [
+        "需补足控制边界、通信状态和服务降级，不将影像当作在轨工程验证。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "orbital-photometry",
+      "title": "轨道光度与反事实实验",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "轨道算力",
+      "priority": "P1",
+      "scenario_ids": [
+        "S01",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/orbital-photometry/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/orbital-photometry/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/orbital-photometry/index.html",
+      "source_updated_at": "2026-11-16",
+      "catalogue_status": "ready",
+      "catalogue_description": "按方位比较数量密度和面亮度，观察单星视星等并做单因素反事实。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用单因素反事实、数量密度与面亮度分开比较的方法。"
+      ],
+      "adaptation_gaps": [
+        "保留原几何和光度假设；不得把可见性输出直接解释为碰撞风险。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "orbital-sky-lab",
+      "title": "晨昏线：轨道算力天空实验室",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "轨道算力",
+      "priority": "P1",
+      "scenario_ids": [
+        "S01",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/orbital-sky-lab/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/orbital-sky-lab/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/orbital-sky-lab/index.html",
+      "source_updated_at": "2026-11-15",
+      "catalogue_status": "ready",
+      "catalogue_description": "探索轨道算力在一天中的可见窗口、地影、地面天空与工业规模。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用地影、可见窗口、工业规模和地面天空之间的关系。"
+      ],
+      "adaptation_gaps": [
+        "需与2040统一实体和参数连接；原天文近似不能承担完整风险认证。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "orbital-visual-atlas",
+      "title": "轨道算力天空视觉图集",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "轨道算力",
+      "priority": "P2",
+      "scenario_ids": [
+        "S01",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/orbital-visual-atlas/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/orbital-visual-atlas/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/orbital-visual-atlas/index.html",
+      "source_updated_at": "2026-11-15",
+      "catalogue_status": "ready",
+      "catalogue_description": "一组关于算力星座与全球夜空的研究视觉场景。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用研究视觉的场景组织和对全球影响的表达方式。"
+      ],
+      "adaptation_gaps": [
+        "图像是研究表达；需要逐项保留素材署名与许可，不能宣传为已观测景象。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "industrial",
+      "title": "40亿人工业化交互研究系统",
+      "status": "verified_catalogue",
+      "type": "研究工作台",
+      "theme": "四十亿人的工业化",
+      "priority": "P0",
+      "scenario_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S09"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/industrial/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/industrial/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/industrial/index.html",
+      "source_updated_at": "2026-10-23",
+      "catalogue_status": "ready",
+      "catalogue_description": "从全球工业化总览走进非洲十国，探索能源、外汇、维修、工业再生产与家庭生活之间的关系。",
+      "catalogue_notes": "“40亿人”为原研究范围的聚合叙事，不是官方未工业化人口分类。 工业平台与家庭账本是独立情景，不是国家增长或现代化预算预测。",
+      "auxiliary_urls": [
+        "https://postai-inst.github.io/labs/projects/industrial/archive/alternate-accounting-v1.html",
+        "https://postai-inst.github.io/labs/projects/industrial/versions.html",
+        "https://postai-inst.github.io/labs/projects/industrial/postai-industrial-futures.html"
+      ],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用能源、外汇、维修、工业再生产与家庭生活的联系，以及地区异质性。"
+      ],
+      "adaptation_gaps": [
+        "40亿是研究量级，不是官方人口类别；主系统与另一核算稿口径分开；增加断供、退出供应商与自主维护测试。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "bootstrap",
+      "title": "工业自举与摩尔规律实验室",
+      "status": "verified_catalogue",
+      "type": "研究工作台",
+      "theme": "工业自举",
+      "priority": "P0",
+      "scenario_ids": [
+        "S02",
+        "S03",
+        "S06",
+        "S10"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/bootstrap/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/bootstrap/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/bootstrap/index.html",
+      "source_updated_at": "2026-10-28",
+      "catalogue_status": "ready",
+      "catalogue_description": "用能源、材料、设备和建设四部门模型，比较30年与50年的自动化扩张、维护和外部供应约束。",
+      "catalogue_notes": "默认数据是示例假设，未连接真实行业遥测。 页面内可选刷新只在打开页面时运行；可选代理接口需要另行部署后端。 指标是部门相对产能的约束值，不是GDP或收入预测。",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用能源、材料、设备、建设四部门和维护、进口、投产时滞约束。"
+      ],
+      "adaptation_gaps": [
+        "部门相对产能不等于GDP或收入；比赛需锁定起点、单位、更新顺序和验证样例。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "execution-reliability",
+      "title": "本地执行可靠性实验室",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "工业自举",
+      "priority": "P0",
+      "scenario_ids": [
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/execution-reliability/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/execution-reliability/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/execution-reliability/index.html",
+      "source_updated_at": "2026-10-30",
+      "catalogue_status": "ready",
+      "catalogue_description": "将本地执行风险拆成五条作用路径，观察它们怎样改变工业扩张。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用本地执行可靠性改变工业扩张的多路径框架。"
+      ],
+      "adaptation_gaps": [
+        "将抽象风险拆为可观测故障、恢复时间和维修资源；不直接沿用未经审计的概率。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "factory",
+      "title": "模块化制造沙盘",
+      "status": "verified_catalogue",
+      "type": "三维沙盘",
+      "theme": "工业自举",
+      "priority": "P1",
+      "scenario_ids": [
+        "S02",
+        "S03",
+        "S04",
+        "S06"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/factory/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/factory/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/factory/index.html",
+      "source_updated_at": "2026-11-20",
+      "catalogue_status": "ready",
+      "catalogue_description": "配置加工、装配、测试与公用工程，在有尺度的三维工厂中比较订单、瓶颈、扩容和生活图景。",
+      "catalogue_notes": "工时、成本与负荷为情景假设。 三维布局与月度产能尚未联合优化；不代替真实工程设计。",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用加工、装配、测试、公用工程与订单瓶颈的模块划分。"
+      ],
+      "adaptation_gaps": [
+        "三维布局与月度产能未联合优化；需要统一物料清单、停机状态、在制品和安全边界。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "capital-flows",
+      "title": "资本迁移：平台到算力资金流图谱",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "养算力与分配",
+      "priority": "P1",
+      "scenario_ids": [
+        "S05",
+        "S08",
+        "S09"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/capital-flows/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/capital-flows/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/capital-flows/index.html",
+      "source_updated_at": "2026-11-12",
+      "catalogue_status": "ready",
+      "catalogue_description": "从平台现金流和资本开支出发，比较中美平台向算力投资转移的机制。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用平台现金流、资本开支与集中算力投资之间的资金流表示。"
+      ],
+      "adaptation_gaps": [
+        "区分会计恒等式与行为假设；更新原始数据并添加不同所有权和公共分享机制。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "income-compute",
+      "title": "钱没有消失，繁荣去了哪里？",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "养算力与分配",
+      "priority": "P0",
+      "scenario_ids": [
+        "S02",
+        "S05",
+        "S08",
+        "S09"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/income-compute/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/income-compute/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/income-compute/index.html",
+      "source_updated_at": "2026-11-03",
+      "catalogue_status": "ready",
+      "catalogue_description": "交互检验平台费用、经营利润、收入分配与集中算力投资的行业差异。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用平台费用、经营利润、收入分配与算力投资的机制比较。",
+        "与既有研究的收入需求、资本能力、知识创新三循环对照，分别记录生活改善、再投资能力与可持续学习。"
+      ],
+      "adaptation_gaps": [
+        "乘数与消费倾向属于可争议假设；不得把情景结果写为未来收入预测。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "ten-year-economy",
+      "title": "钱的下一站：十年产业与收入循环",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "养算力与分配",
+      "priority": "P1",
+      "scenario_ids": [
+        "S02",
+        "S05",
+        "S09"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/ten-year-economy/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/ten-year-economy/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/ten-year-economy/index.html",
+      "source_updated_at": "2026-11-03",
+      "catalogue_status": "ready",
+      "catalogue_description": "用行业观察台与十年热图推演产业、收入循环和积累能力的变化。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用产业、收入循环和积累能力的时序展示。"
+      ],
+      "adaptation_gaps": [
+        "重新对齐2040起点及时间步长；经济存量、流量和价格基期必须分开。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "economic-narrative",
+      "title": "钱的下一站：叙事与研究工作台",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "养算力与分配",
+      "priority": "P1",
+      "scenario_ids": [
+        "S05",
+        "S09"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/economic-narrative/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/economic-narrative/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/economic-narrative/index.html",
+      "source_updated_at": "2026-11-04",
+      "catalogue_status": "ready",
+      "catalogue_description": "把动态叙事、产业研究舱和配音时间轴放进同一交互系统。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用叙事、产业研究工作台与解释时间轴的多层呈现。"
+      ],
+      "adaptation_gaps": [
+        "只迁移经过授权和依赖审计的片段；声音资源与外部服务需单独核对。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "ai-multiplier-gallery",
+      "title": "AI乘数效应：交互图片画廊",
+      "status": "verified_catalogue",
+      "type": "交互视觉",
+      "theme": "养算力与分配",
+      "priority": "P2",
+      "scenario_ids": [
+        "S05",
+        "S09"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/ai-multiplier-gallery/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/ai-multiplier-gallery/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/ai-multiplier-gallery/index.html",
+      "source_updated_at": "2026-11-12",
+      "catalogue_status": "ready",
+      "catalogue_description": "平台经济、算力投入与生活改善主题的研究图集，含来源和阅读指南。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [
+        "https://postai-inst.github.io/labs/projects/ai-multiplier-gallery/sources.html"
+      ],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用资金、算力投入与生活改善之间的解释图和阅读结构。"
+      ],
+      "adaptation_gaps": [
+        "图集不是可执行经济引擎；证据日期、图片版权和原始来源需保持。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "us-china",
+      "title": "中美K型分化研究工作台",
+      "status": "verified_catalogue",
+      "type": "研究工作台",
+      "theme": "养算力与分配",
+      "priority": "P1",
+      "scenario_ids": [
+        "S05",
+        "S08",
+        "S09"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/us-china/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/us-china/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/us-china/index.html",
+      "source_updated_at": "2026-10-28",
+      "catalogue_status": "ready",
+      "catalogue_description": "比较技术扩散、劳动转型、资产所有权、公共分享和生活成本怎样影响不同收入群体。",
+      "catalogue_notes": "情景账本不是GDP或实际可支配收入预测。 世界银行数据刷新依赖公开API；FRED、BLS及NBS适配仍是预留流程。 不同部署地址的浏览器本地记录独立，请通过JSON导入导出迁移。",
+      "auxiliary_urls": [
+        "https://postai-inst.github.io/labs/projects/us-china/archive/2026-10-27-standalone.html",
+        "https://postai-inst.github.io/labs/projects/us-china/versions.html"
+      ],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用技术扩散、劳动转型、资产所有权与公共分享的比较维度。"
+      ],
+      "adaptation_gaps": [
+        "原账本不是GDP预测；公开API和预留数据适配须实测，避免用单一国别参数代表所有地区。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "social-ecology",
+      "title": "繁荣流向谁：社会生态位与经济闭环",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "适人性与社会制度",
+      "priority": "P0",
+      "scenario_ids": [
+        "S02",
+        "S04",
+        "S05",
+        "S09",
+        "S11"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/social-ecology/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/social-ecology/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/social-ecology/index.html",
+      "source_updated_at": "2026-10-09",
+      "catalogue_status": "ready",
+      "catalogue_description": "检验不同人的社会生态位、生活成本支付机制与长期经济闭环。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用社会生态位、生活成本支付机制与经济闭环的分析框架。"
+      ],
+      "adaptation_gaps": [
+        "补充真实可执行的退出、申诉、替代服务与责任记录；不是经过验证的适人性量表。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "human-ecology",
+      "title": "异质而共生：后AI社会设计实验室",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "适人性与社会制度",
+      "priority": "P0",
+      "scenario_ids": [
+        "S04",
+        "S05",
+        "S09",
+        "S11"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/human-ecology/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/human-ecology/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/human-ecology/index.html",
+      "source_updated_at": "2026-10-10",
+      "catalogue_status": "ready",
+      "catalogue_description": "把人口异质性、组织方式、收入与公共制度放入社会设计情景。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用人口异质性、组织方式、收入与公共制度的情景比较。"
+      ],
+      "adaptation_gaps": [
+        "需要说明代表性限制与价值冲突，不能把单一综合分数当作所有人的共同偏好。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "civilization",
+      "title": "后AI文明探索图谱",
+      "status": "verified_catalogue",
+      "type": "三维沙盘",
+      "theme": "太空工业与文明",
+      "priority": "P0",
+      "scenario_ids": [
+        "S03",
+        "S07",
+        "S10",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/civilization/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/civilization/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/civilization/index.html",
+      "source_updated_at": "2026-10-13",
+      "catalogue_status": "ready",
+      "catalogue_description": "进入虚构空间工厂的连续故事，通过太阳系控制台与交互实验思考AI风险、控制窗口、机器意义和文明共存。",
+      "catalogue_notes": "轨道采用2000—2050教学近似，事件窗口和工厂模型属于显式假设。 WebGL不可用时降级至二维图解。 论文插图保留原来源与许可，不代表本研究所原创实测。",
+      "auxiliary_urls": [
+        "https://postai-inst.github.io/labs/projects/civilization/PostAI_Civilization_Atlas.html",
+        "https://postai-inst.github.io/labs/projects/civilization/versions.html"
+      ],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用空间工厂、控制窗口、机器意义与文明共存的跨尺度提问。"
+      ],
+      "adaptation_gaps": [
+        "旧轨道教学近似与故事窗口是显式假设；本次需要2040状态、实体关系及可复测事件。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "futures-studio",
+      "title": "文明边界：后AI未来学工作台",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "未来学方法",
+      "priority": "P1",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S10",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/futures-studio/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/futures-studio/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/futures-studio/index.html",
+      "source_updated_at": "2026-10-08",
+      "catalogue_status": "ready",
+      "catalogue_description": "课程、文献书架与文明实验室，连接证据阅读和未来情景推演。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用证据阅读、情景推演和课程书架的组织方式。"
+      ],
+      "adaptation_gaps": [
+        "赛题需独立冻结来源和假设，不能以文献数量代替有效性或概率证据。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "dialogue-theatre",
+      "title": "谁教会机器知道轻重：思想剧场",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "未来学方法",
+      "priority": "P2",
+      "scenario_ids": [
+        "S09",
+        "S11",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/dialogue-theatre/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/dialogue-theatre/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/dialogue-theatre/index.html",
+      "source_updated_at": "2026-10-23",
+      "catalogue_status": "ready",
+      "catalogue_description": "用分章对白和交互场景讨论 AI 的判断、分寸与人与机器的关系。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用价值冲突的分章对白与人与机器关系的讨论入口。"
+      ],
+      "adaptation_gaps": [
+        "将戏剧观点与证据判断分开；不能替代评测协议或参与者同意。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "futures-reader",
+      "title": "集智未来学：第一批 37 页讲义",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "未来学方法",
+      "priority": "P2",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/futures-reader/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/futures-reader/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/futures-reader/index.html",
+      "source_updated_at": "2026-10-14",
+      "catalogue_status": "ready",
+      "catalogue_description": "未来学读书会图文讲义的离线翻页阅读器。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用研究工作坊的阅读材料入口和离线阅读形式。"
+      ],
+      "adaptation_gaps": [
+        "原讲义不是本次最新证据综述；逐页核对引用、许可及是否适用于新赛题。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "boardgame-lab",
+      "title": "后AI游戏实验室",
+      "status": "verified_catalogue",
+      "type": "游戏目录",
+      "theme": "未来生活与桌游",
+      "priority": "P1",
+      "scenario_ids": [
+        "S02",
+        "S04",
+        "S09",
+        "S11"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/boardgame-lab/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/boardgame-lab/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/boardgame-lab/index.html",
+      "source_updated_at": "2026-11-24",
+      "catalogue_status": "ready",
+      "catalogue_description": "从桌面合作建设到在线规则怪谈，进入后AI研究所的未来生活实验。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": "https://github.com/PostAI-Inst/boardgame-lab",
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用游戏目录、体验入口和主持材料的组织结构。"
+      ],
+      "adaptation_gaps": [
+        "目录不是统一规则引擎；各游戏版本与适用人数需分别保留。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "fut100k",
+      "title": "十万个未来：未来已有人居住",
+      "status": "verified_catalogue",
+      "type": "合作叙事桌游",
+      "theme": "未来生活与桌游",
+      "priority": "P0",
+      "scenario_ids": [
+        "S02",
+        "S04",
+        "S09",
+        "S11"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/boardgame-lab/games/fut100k/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/boardgame-lab/games/fut100k/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/boardgame-lab/games/fut100k/index.html",
+      "source_updated_at": "2026-11-24",
+      "catalogue_status": "ready",
+      "catalogue_description": "2–4人、六幕未来的合作建设与生活叙事桌游。汇集99张卡牌、城市棋盘、规则与故事回声册。",
+      "catalogue_notes": "满画幅1.2试玩版本；含完整A4打印包。",
+      "auxiliary_urls": [],
+      "related_repository_url": "https://github.com/PostAI-Inst/boardgame-lab",
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用六幕合作建设、生活后果、卡牌和故事回声的参与机制。"
+      ],
+      "adaptation_gaps": [
+        "原桌游与2040挑战需逐卡映射；不把故事选择当成预测准确率或代表性民意。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "postai-rules",
+      "title": "后AI生活须知：本人仍在此处",
+      "status": "verified_catalogue",
+      "type": "在线叙事游戏",
+      "theme": "未来生活与桌游",
+      "priority": "P1",
+      "scenario_ids": [
+        "S08",
+        "S09",
+        "S11"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/boardgame-lab/games/postai-rules/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/boardgame-lab/games/postai-rules/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/boardgame-lab/games/postai-rules/index.html",
+      "source_updated_at": "2026-11-24",
+      "catalogue_status": "ready",
+      "catalogue_description": "城市确认家人已经全部到齐，弟弟的座位却空着。通过调查、证据与选择走入规则背后的制度。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": "https://github.com/PostAI-Inst/boardgame-lab",
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用调查、证据、身份与制度冲突的体验方式。"
+      ],
+      "adaptation_gaps": [
+        "原故事内容与比赛测试须分开；给玩家明确虚构边界及可撤回参与方式。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "tomorrow-open",
+      "title": "明天照常营业：早期原型 v0.1",
+      "status": "verified_catalogue",
+      "type": "桌游档案",
+      "theme": "未来生活与桌游",
+      "priority": "P2",
+      "scenario_ids": [
+        "S02",
+        "S09",
+        "S11"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/tomorrow-open/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/tomorrow-open/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/tomorrow-open/index.html",
+      "source_updated_at": "2026-10-28",
+      "catalogue_status": "ready",
+      "catalogue_description": "十万个未来系列的早期新湾社区剧本：4人、3轮、27张原卡；提供卡牌预览、原版规则与打印套件。",
+      "catalogue_notes": "早期历史原型，尚未真人试玩；与新版99卡/六幕版本并列，不混用规则。",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用小规模社区冲突、27卡和三轮结构作为轻量工作坊参考。"
+      ],
+      "adaptation_gaps": [
+        "这是尚未真人试玩的早期原型；不得与99卡六幕版本混用规则或宣称已验证。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "magnetic-glove",
+      "title": "FLUX LAB：磁感知六自由度解算",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "机器人与人机接口",
+      "priority": "P2",
+      "scenario_ids": [
+        "S04"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/magnetic-glove/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/magnetic-glove/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/magnetic-glove/index.html",
+      "source_updated_at": "2026-11-16",
+      "catalogue_status": "ready",
+      "catalogue_description": "九个带符号观测解出六自由度，含空间切片、波形、串口实验与解算过程。",
+      "catalogue_notes": "串口接入需支持 Web Serial 的桌面浏览器并由使用者自行授予设备访问；离线演示可直接运行。",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用传感观测、位姿解算、可视化和不确定性解释的教学结构。"
+      ],
+      "adaptation_gaps": [
+        "不是机器人劳动云或已验证遥操作控制器；硬件接入、标定、权限和安全限位须重新设计。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "auto-am-materials",
+      "title": "汽车增材制造：工艺与材料图谱",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "材料与制造",
+      "priority": "P2",
+      "scenario_ids": [
+        "S03",
+        "S06"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/auto-am-materials/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/auto-am-materials/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/auto-am-materials/index.html",
+      "source_updated_at": "2026-11-18",
+      "catalogue_status": "ready",
+      "catalogue_description": "浏览 SLM、SLS 与光固化汽车零部件、材料牌号和工艺参数。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用材料—工艺—零部件的分类方法与资料查找入口。"
+      ],
+      "adaptation_gaps": [
+        "材料参数和生产能力需逐条重核；不能把案例目录直接转成合格工艺或当地可获得性。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "research-praxist",
+      "title": "PRAXIST：可演化研究系统",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "证据与研究流程",
+      "priority": "P1",
+      "scenario_ids": [
+        "S03",
+        "S08",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/research-praxist/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/research-praxist/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/research-praxist/index.html",
+      "source_updated_at": "2026-09-28",
+      "catalogue_status": "ready",
+      "catalogue_description": "研究流程的五种增强方向、改进提案与证据边界交互图谱。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用研究分支、改进提案与证据边界的记录方式。"
+      ],
+      "adaptation_gaps": [
+        "该图谱不是本次自动研究后端；需要定义任务日志、人工确认和复现包。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "praxist",
+      "title": "PRAXIST · IceCube研究轨迹",
+      "status": "verified_catalogue",
+      "type": "研究工作台",
+      "theme": "证据与研究流程",
+      "priority": "P2",
+      "scenario_ids": [
+        "S03",
+        "S08",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/praxist/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/praxist/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/praxist/index.html",
+      "source_updated_at": "2026-08-30",
+      "catalogue_status": "ready",
+      "catalogue_description": "以可交互的研究谱系浏览自动化科学探索步骤、证据与研究分支。",
+      "catalogue_notes": "原项目研究记录的可视化；迁移没有新增实验或独立复现。",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用研究谱系、步骤与分支的可追溯表达。"
+      ],
+      "adaptation_gaps": [
+        "原研究轨迹展示不等于独立复现；赛事必须记录自己的输入、版本与结果。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "infographic-guide",
+      "title": "后AI系列信息图交互手册",
+      "status": "verified_catalogue",
+      "type": "交互研究",
+      "theme": "证据与研究流程",
+      "priority": "P2",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S12"
+      ],
+      "url": "https://postai-inst.github.io/labs/projects/infographic-guide/index.html",
+      "public_url": "https://postai-inst.github.io/labs/projects/infographic-guide/index.html",
+      "repository": "PostAI-Inst/labs",
+      "repository_path": "projects/infographic-guide/index.html",
+      "source_updated_at": "2026-09-28",
+      "catalogue_status": "ready",
+      "catalogue_description": "从研究问题到八张图的论证设计、机制解释与证据语言。",
+      "catalogue_notes": "",
+      "auxiliary_urls": [],
+      "related_repository_url": null,
+      "source_catalogue_url": "https://github.com/PostAI-Inst/labs/blob/bb60f1662463fc892f39a3f5ff67c6b9738fcd58/projects.json",
+      "reuse": [
+        "复用从问题到机制、证据与结论的表达结构。"
+      ],
+      "adaptation_gaps": [
+        "宣传图必须标明现实证据、2040假设和赛内观测，不能合并成一个事实层。"
+      ],
+      "verification": {
+        "catalogue": "verified",
+        "live_page": "not_retested",
+        "source_code": "not_downloaded_or_audited",
+        "runtime": "not_run",
+        "licence": "retain_original_terms_review_before_copy"
+      },
+      "source_migration_status": "reference_only_not_copied",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "robot-labour-cloud-research",
+      "title": "机器人劳动云与有效劳动部署",
+      "theme": "机器人劳动云",
+      "scenario_ids": [
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "related_asset_ids": [
+        "factory",
+        "execution-reliability",
+        "magnetic-glove"
+      ],
+      "reuse": [
+        "区分产量、出货、在役存量、有效部署、可靠工时与等效劳动；比较任务质量、远程协助和维修组织。"
+      ],
+      "adaptation_gaps": [
+        "未在已核对的41项目录中找到独立同名应用；需建立任务、设备、操作者、工时、责任和恢复的统一数据结构。"
+      ],
+      "status": "historical_lead",
+      "type": "研究框架线索",
+      "priority": "P1",
+      "url": null,
+      "public_url": null,
+      "repository_path": null,
+      "verification": {
+        "catalogue": "no_standalone_entry_found_in_reviewed_catalogue",
+        "live_page": "not_applicable",
+        "source_code": "not_obtained",
+        "runtime": "not_run"
+      },
+      "source_migration_status": "conceptual_synthesis_only",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "four-billion-physical-capital-research",
+      "title": "四十亿人工业化的物理资本与本地闭环",
+      "theme": "四十亿人的工业化",
+      "scenario_ids": [
+        "S02",
+        "S03",
+        "S06"
+      ],
+      "related_asset_ids": [
+        "industrial",
+        "bootstrap",
+        "factory"
+      ],
+      "reuse": [
+        "区分买到工业品、拥有持续购买力和本地制造、维护、改进、复制能力；以区域模块检验能源、住房和基础设施。"
+      ],
+      "adaptation_gaps": [
+        "既有表格与模型包是待进一步核验的线索，本库未取得和审计原表；不能把历史估算数直接写成2040预算或预测。"
+      ],
+      "status": "historical_lead",
+      "type": "研究框架线索",
+      "priority": "P1",
+      "url": null,
+      "public_url": null,
+      "repository_path": null,
+      "verification": {
+        "catalogue": "no_standalone_entry_found_in_reviewed_catalogue",
+        "live_page": "not_applicable",
+        "source_code": "not_obtained",
+        "runtime": "not_run"
+      },
+      "source_migration_status": "conceptual_synthesis_only",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "global-resource-balance-research",
+      "title": "全球机器人、端侧智能与能源材料账本",
+      "theme": "能源与材料",
+      "scenario_ids": [
+        "S03",
+        "S04",
+        "S06",
+        "S09"
+      ],
+      "related_asset_ids": [
+        "compute-future",
+        "bootstrap",
+        "auto-am-materials"
+      ],
+      "reuse": [
+        "把机器人、终端、云计算和交通需求转成电力、材料、芯片及维护需求，显式检查单位和回收。"
+      ],
+      "adaptation_gaps": [
+        "未核验独立公开可执行账本；资源储量、可采性、产能、回收和价格不得混为一谈。"
+      ],
+      "status": "historical_lead",
+      "type": "研究框架线索",
+      "priority": "P1",
+      "url": null,
+      "public_url": null,
+      "repository_path": null,
+      "verification": {
+        "catalogue": "no_standalone_entry_found_in_reviewed_catalogue",
+        "live_page": "not_applicable",
+        "source_code": "not_obtained",
+        "runtime": "not_run"
+      },
+      "source_migration_status": "conceptual_synthesis_only",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "space-industrial-bootstrap-research",
+      "title": "指数化太空工业与地月工业自举",
+      "theme": "太空工业",
+      "scenario_ids": [
+        "S01",
+        "S06",
+        "S10",
+        "S12"
+      ],
+      "related_asset_ids": [
+        "rocket",
+        "civilization",
+        "bootstrap"
+      ],
+      "reuse": [
+        "复用运输、装配、能源、材料、制造、维修与扩张之间的闭环提问；检验进口依赖和服务地球的需求。"
+      ],
+      "adaptation_gaps": [
+        "未核验独立地月工业仿真器；需区分质量自给、关键零件自给、能量自给和经济可持续性。"
+      ],
+      "status": "historical_lead",
+      "type": "研究框架线索",
+      "priority": "P1",
+      "url": null,
+      "public_url": null,
+      "repository_path": null,
+      "verification": {
+        "catalogue": "no_standalone_entry_found_in_reviewed_catalogue",
+        "live_page": "not_applicable",
+        "source_code": "not_obtained",
+        "runtime": "not_run"
+      },
+      "source_migration_status": "conceptual_synthesis_only",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "human-suitability-research",
+      "title": "适人性：人的处境、选择与制度后果",
+      "theme": "适人性与社会制度",
+      "scenario_ids": [
+        "S02",
+        "S04",
+        "S05",
+        "S08",
+        "S09",
+        "S11",
+        "S12"
+      ],
+      "related_asset_ids": [
+        "human-ecology",
+        "social-ecology",
+        "dialogue-theatre"
+      ],
+      "reuse": [
+        "把人的自主、尊严、可理解性、退出、申诉、可替代性和实际生活改善转成可讨论的判断。",
+        "将公共算力、Self-Authorship（自我塑造）和不被系统替代决定生活目标的权利作为价值讨论，不把它们伪装为已有统一量表。"
+      ],
+      "adaptation_gaps": [
+        "相关公开工具不等于已验证适人性量表；本次需声明价值选择、代表性限制和评审冲突处理。"
+      ],
+      "status": "historical_lead",
+      "type": "研究框架线索",
+      "priority": "P1",
+      "url": null,
+      "public_url": null,
+      "repository_path": null,
+      "verification": {
+        "catalogue": "no_standalone_entry_found_in_reviewed_catalogue",
+        "live_page": "not_applicable",
+        "source_code": "not_obtained",
+        "runtime": "not_run"
+      },
+      "source_migration_status": "conceptual_synthesis_only",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "future-life-experiment-method",
+      "title": "未来生活实验：分支生活切片与判断更新",
+      "theme": "未来生活与桌游",
+      "scenario_ids": [
+        "S02",
+        "S04",
+        "S09",
+        "S11"
+      ],
+      "related_asset_ids": [
+        "fut100k",
+        "postai-rules",
+        "tomorrow-open"
+      ],
+      "reuse": [
+        "使用低负担选择、真实取舍、连续后果和判断更新，把技术风险放入人的日常。"
+      ],
+      "adaptation_gaps": [
+        "未核验独立同名公开程序；需要另行设计参与说明、匿名记录字段和研究用途，不把游戏选择当作代表性调查。"
+      ],
+      "status": "historical_lead",
+      "type": "研究框架线索",
+      "priority": "P1",
+      "url": null,
+      "public_url": null,
+      "repository_path": null,
+      "verification": {
+        "catalogue": "no_standalone_entry_found_in_reviewed_catalogue",
+        "live_page": "not_applicable",
+        "source_code": "not_obtained",
+        "runtime": "not_run"
+      },
+      "source_migration_status": "conceptual_synthesis_only",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "orbital-critical-point-concept",
+      "title": "轨道临界点：系统性协调失效的情景构想",
+      "theme": "轨道算力",
+      "scenario_ids": [
+        "S01",
+        "S07",
+        "S09",
+        "S10"
+      ],
+      "related_asset_ids": [
+        "orbital-observatory",
+        "compute-future",
+        "rocket"
+      ],
+      "reuse": [
+        "区分业务算力、跨星协调和本地飞行安全，连接服务中断、可信恢复与地面依赖。"
+      ],
+      "adaptation_gaps": [
+        "既有构想不是已交付沙盘；本次统一到2040；攻击、失联、近遇、碰撞和碎片长期演化必须分开建模。"
+      ],
+      "status": "historical_lead",
+      "type": "研究框架线索",
+      "priority": "P1",
+      "url": null,
+      "public_url": null,
+      "repository_path": null,
+      "verification": {
+        "catalogue": "no_standalone_entry_found_in_reviewed_catalogue",
+        "live_page": "not_applicable",
+        "source_code": "not_obtained",
+        "runtime": "not_run"
+      },
+      "source_migration_status": "conceptual_synthesis_only",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "world-2040-common-setting",
+      "title": "2040统一世界设定",
+      "theme": "本次新增",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "repository_path": "docs/01-world-2040.md",
+      "reuse": [
+        "把既有研究按共同年份、依赖关系和术语连接。"
+      ],
+      "adaptation_gaps": [
+        "这是设计文件；需要参数审计、实体注册表和可执行状态更新规则才能成为沙盘。"
+      ],
+      "status": "new_for_2040",
+      "type": "设计与协作文件",
+      "priority": "P0",
+      "url": "https://github.com/706-Youth-Space/Post-AI-risk-in-2040/blob/main/docs/01-world-2040.md",
+      "public_url": null,
+      "verification": {
+        "catalogue": "new_design",
+        "live_page": "not_applicable",
+        "source_code": "design_only",
+        "runtime": "no_runnable_sandbox"
+      },
+      "source_migration_status": "new_authored_design_not_imported_code",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "world-2040-scenario-atlas",
+      "title": "2040十二场景与跨域事件链",
+      "theme": "本次新增",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "repository_path": "docs/02-scenario-atlas.md",
+      "related_paths": [
+        "data/scenarios.json",
+        "data/events.json"
+      ],
+      "reuse": [
+        "将轨道、工业、劳动、分配、公共服务与生态探索转成共享世界中的挑战。"
+      ],
+      "adaptation_gaps": [
+        "情景和事件数据是设计输入，不是已实现的多域仿真引擎。"
+      ],
+      "status": "new_for_2040",
+      "type": "设计与协作文件",
+      "priority": "P0",
+      "url": "https://github.com/706-Youth-Space/Post-AI-risk-in-2040/blob/main/docs/02-scenario-atlas.md",
+      "public_url": null,
+      "verification": {
+        "catalogue": "new_design",
+        "live_page": "not_applicable",
+        "source_code": "design_only",
+        "runtime": "no_runnable_sandbox"
+      },
+      "source_migration_status": "new_authored_design_not_imported_code",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "world-2040-evaluation-design",
+      "title": "共同评测与沙盘接口设计",
+      "theme": "本次新增",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "repository_path": "docs/06-evaluation.md",
+      "related_paths": [
+        "docs/08-sandbox-architecture.md"
+      ],
+      "reuse": [
+        "设计基线、证据提交、回放、恢复与跨组协作的评测接口。"
+      ],
+      "adaptation_gaps": [
+        "评测规则尚需试跑和校准；不代表已有验证过的测试平台或认证。"
+      ],
+      "status": "new_for_2040",
+      "type": "设计与协作文件",
+      "priority": "P0",
+      "url": "https://github.com/706-Youth-Space/Post-AI-risk-in-2040/blob/main/docs/06-evaluation.md",
+      "public_url": null,
+      "verification": {
+        "catalogue": "new_design",
+        "live_page": "not_applicable",
+        "source_code": "design_only",
+        "runtime": "no_runnable_sandbox"
+      },
+      "source_migration_status": "new_authored_design_not_imported_code",
+      "verified_on": "2026-11-29"
+    },
+    {
+      "id": "world-2040-source-register",
+      "title": "来源与假设分层登记",
+      "theme": "本次新增",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "repository_path": "docs/09-source-and-assumption-register.md",
+      "related_paths": [
+        "docs/03-research-lineage.md",
+        "data/assets.json"
+      ],
+      "reuse": [
+        "区分现实证据、历史研究假设、本次2040设定、模型输出和赛内观察。"
+      ],
+      "adaptation_gaps": [
+        "持续补全原始出处、单位、范围、版本和不确定性；不能用目录核验替代数据复核。"
+      ],
+      "status": "new_for_2040",
+      "type": "设计与协作文件",
+      "priority": "P0",
+      "url": "https://github.com/706-Youth-Space/Post-AI-risk-in-2040/blob/main/docs/09-source-and-assumption-register.md",
+      "public_url": null,
+      "verification": {
+        "catalogue": "new_design",
+        "live_page": "not_applicable",
+        "source_code": "design_only",
+        "runtime": "no_runnable_sandbox"
+      },
+      "source_migration_status": "new_authored_design_not_imported_code",
+      "verified_on": "2026-11-29"
+    }
+  ]
+}

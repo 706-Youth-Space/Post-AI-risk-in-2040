@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0",
+  "world_year": 2040,
+  "version": "0.1",
+  "registered_on": "2026-11-29",
+  "status": "draft_not_frozen",
+  "assumptions": [
+    {
+      "id": "A00",
+      "title": "2040共同世界",
+      "status": "design_assumption",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "value": 2040,
+      "unit": "year",
+      "interpretation": "所有事件从架空2040年开始；真实赛事日期另记。",
+      "limit": "不表示技术能力到达年份预测。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A01",
+      "title": "十万级轨道算力星座",
+      "status": "design_assumption",
+      "scenario_ids": [
+        "S01",
+        "S07",
+        "S10"
+      ],
+      "value": 100000,
+      "unit": "spacecraft",
+      "interpretation": "异构星座规模背景；各层权限、轨道与计算能力分别建模。",
+      "limit": "数量不能推导有效算力、可用率或真实碰撞概率。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A02",
+      "title": "服务依赖与替代容量",
+      "status": "open_parameter",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S04",
+        "S07",
+        "S09"
+      ],
+      "value": null,
+      "unit": "declared_per_model",
+      "interpretation": "轨道、地面、离线与人工替代的容量和切换成本需冻结。",
+      "limit": "不得默认所有地方服务依赖同一网络或拥有无限备份。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A03",
+      "title": "四十亿人的工业化研究规模",
+      "status": "research_framing",
+      "scenario_ids": [
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S09"
+      ],
+      "value": 4000000000,
+      "unit": "people_in_research_scope",
+      "interpretation": "继承后AI研究量级；地方发展阶段与路径分别描述。",
+      "limit": "不是官方人口类别、制造业人数或已完成工业化预测。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A04",
+      "title": "地方工业能力与自主",
+      "status": "open_parameter",
+      "scenario_ids": [
+        "S02",
+        "S03",
+        "S04",
+        "S10"
+      ],
+      "value": null,
+      "unit": "task_and_capacity_measures",
+      "interpretation": "分别测生产、维修、升级、复制及供应商退出后的运行能力。",
+      "limit": "采购第一座工厂、质量自给率或产品便宜不等于完整自主。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A05",
+      "title": "收入与治理的多种路径",
+      "status": "design_assumption",
+      "scenario_ids": [
+        "S02",
+        "S05",
+        "S08",
+        "S09",
+        "S11"
+      ],
+      "value": null,
+      "unit": "declared_per_model",
+      "interpretation": "工资、资产收益、公共服务、再投资与地方权利分别计量。",
+      "limit": "不预设唯一所有权、分配制度或政策必然获胜。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A06",
+      "title": "经济循环与乘数",
+      "status": "model_boundary",
+      "scenario_ids": [
+        "S02",
+        "S05",
+        "S08"
+      ],
+      "value": null,
+      "unit": "version_specific",
+      "interpretation": "资金流、生产网络、收入需求与资本能力采用各自公开口径。",
+      "limit": "模型乘数或循环次数不是未来增长率、投资回报或福利事实。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A07",
+      "title": "历史轨道工程预设",
+      "status": "inactive_historical_preset",
+      "scenario_ids": [
+        "S01",
+        "S06",
+        "S10"
+      ],
+      "value": {
+        "power_mw": 3,
+        "mass_tonnes": 30,
+        "lifetime_years": 5,
+        "annual_added_power_gw": 100
+      },
+      "unit": "mixed_historical_units",
+      "interpretation": "历史讨论线索；启用前核对源版本、IT或整星功率、质量边界、寿命和建设能力。",
+      "limit": "本库未启用该组值为默认值；不得用它补齐当前情景的未知参数。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A08",
+      "title": "机器人与有效劳动",
+      "status": "model_boundary",
+      "scenario_ids": [
+        "S03",
+        "S04",
+        "S02"
+      ],
+      "value": null,
+      "unit": "robots_tasks_human_hours",
+      "interpretation": "区分出货、在役、有效部署、已完成任务与劳动当量，计入维护监督人时。",
+      "limit": "不能从设备数直接推导就业、裁员、产能或全天无人工运行。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A09",
+      "title": "能源材料与建设约束",
+      "status": "model_boundary",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S05",
+        "S06",
+        "S10"
+      ],
+      "value": null,
+      "unit": "power_energy_mass_time",
+      "interpretation": "功率、能量、物料、寿命、库存与建设周期分别建账，声明换算。",
+      "limit": "不得混同GW与TWh、年增量与存量、资源储量与当期供给。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A10",
+      "title": "多时间尺度与长期后果",
+      "status": "design_assumption",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S05",
+        "S06",
+        "S10",
+        "S12"
+      ],
+      "value": {
+        "crisis_hours": 72,
+        "optional_followup_years": 30
+      },
+      "unit": "hours_and_years",
+      "interpretation": "即时决策、建设周期和长期后果分开；长期轨道模块独立审核。",
+      "limit": "没有校准模型时只比较条件与敏感性，不输出真实灾害概率。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A11",
+      "title": "人类自主与代理身份",
+      "status": "design_assumption",
+      "scenario_ids": [
+        "S04",
+        "S08",
+        "S09",
+        "S11"
+      ],
+      "value": null,
+      "unit": "authorization_and_rights",
+      "interpretation": "记录授权、撤回、申诉、人工入口与退出，允许多种生活选择。",
+      "limit": "不预设AI有意识，也不把模拟身份当作真实身份认证。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A12",
+      "title": "生态情景范围",
+      "status": "design_scope",
+      "scenario_ids": [
+        "S12"
+      ],
+      "value": null,
+      "unit": "digital_scenarios_only",
+      "interpretation": "仅合成数据、数字情境、监测不确定性与制度研究。",
+      "limit": "无湿实验、生物构建、培养、释放或真实生态安全验证。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A13",
+      "title": "现实赛事日期",
+      "status": "proposed_schedule",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "value": {
+        "start": "2026-12-14",
+        "end": "2027-01-02",
+        "final_start": "2026-12-31",
+        "final_end": "2027-01-02",
+        "timezone": "Asia/Shanghai"
+      },
+      "unit": "calendar_dates",
+      "interpretation": "筹备建议；由主办工作组落实场地、人手、伙伴和外部试跑后冻结。",
+      "limit": "不是已确认活动或自动日程安排。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A14",
+      "title": "压力测试与现实风险",
+      "status": "model_boundary",
+      "scenario_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "value": null,
+      "unit": "test_cases",
+      "interpretation": "正常任务分母、异常任务族、资源预算和样本数分别公开。",
+      "limit": "压力测试频率不能换成现实事故率、保费、赔付率或承保结论。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    },
+    {
+      "id": "A15",
+      "title": "共享依赖与不确定证据",
+      "status": "open_parameter",
+      "scenario_ids": [
+        "S01",
+        "S03",
+        "S04",
+        "S07",
+        "S08",
+        "S09",
+        "S11",
+        "S12"
+      ],
+      "value": null,
+      "unit": "case_specific",
+      "interpretation": "区分同源错误、信息过期、环境变化、利益冲突和蓄意攻击的可观察证据。",
+      "limit": "事件叙事不自动证明攻击归因；多来源不等于独立来源。",
+      "active_default": false,
+      "source_register": "docs/09-source-and-assumption-register.md"
+    }
+  ]
+}
